@@ -1,0 +1,5 @@
+cliente_ds/build/
+cliente_ds/*.elf
+cliente_ds/*.nds
+*.map
+__pycache__/
