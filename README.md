@@ -2,7 +2,7 @@
   <img src="docs/img/banner.png" alt="Mirezepam Lite — stream your PC to your Nintendo DS, DS Lite or DSi XL" width="100%">
 </p>
 
-<h1 align="center">Mirezepam Lite — stream your PC to your Nintendo DS · DS Lite · DSi XL</h1>
+<h1 align="center">Mirezepam Lite — stream your PC to your DS / Lite / XL</h1>
 
 <p align="center">
   <b>See and control your Windows PC from an original Nintendo DS.</b><br>
@@ -10,7 +10,7 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/Mirezepam/mirezepam-lite/releases/latest"><img alt="Download" src="https://img.shields.io/badge/download-latest%20release-1e5aa8?style=for-the-badge"></a>
+  <a href="https://github.com/Mirezepam/mirezepam-lite-stream-your-PC-to-your-DS-Lite-XL/releases/latest"><img alt="Download" src="https://img.shields.io/badge/download-latest%20release-1e5aa8?style=for-the-badge"></a>
   <img alt="Made for DS" src="https://img.shields.io/badge/made%20for-DS%20%C2%B7%20DS%20Lite%20%C2%B7%20DSi%20XL-0b2a57?style=for-the-badge">
   <img alt="Windows" src="https://img.shields.io/badge/PC-Windows%2010%20%2F%2011-3d8bd9?style=for-the-badge">
 </p>
@@ -56,7 +56,7 @@ It uses **the same PC app** as the 3DS version (v0.8 or newer). If you already h
 
 ## ⬇️ Download
 
-From the [latest release](https://github.com/Mirezepam/mirezepam-lite/releases/latest):
+From the [latest release](https://github.com/Mirezepam/mirezepam-lite-stream-your-PC-to-your-DS-Lite-XL/releases/latest):
 
 | File | Where it goes |
 |---|---|
